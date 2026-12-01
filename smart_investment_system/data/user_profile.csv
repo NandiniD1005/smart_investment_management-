@@ -1,0 +1,6 @@
+user_id,age,monthly_income,investment_amount,risk_appetite,time_horizon,investment_goal
+U001,22,25000,50000,Medium,3,Wealth Growth
+U002,35,60000,200000,Low,5,Capital Safety
+U003,28,45000,100000,High,4,Aggressive Growth
+U004,45,80000,300000,Low,7,Retirement
+U005,30,50000,150000,Medium,5,Wealth Growth

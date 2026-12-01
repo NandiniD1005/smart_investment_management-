@@ -1,0 +1,9 @@
+sector,avg_return,volatility,risk_score,market_trend
+Banking,12,0.18,6,Stable
+IT,15,0.22,8,Growing
+FMCG,10,0.12,4,Stable
+Energy,11,0.16,5,Stable
+Pharma,13,0.20,7,Growing
+Infrastructure,14,0.21,8,Growing
+Gold,8,0.08,3,Defensive
+Index Funds,11,0.14,5,Stable
